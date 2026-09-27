@@ -1,2 +1,26 @@
-# Smart-Inventory-Forecasting
-AI-powered inventory forecasting platform that uses machine learning and predictive analytics to forecast demand trends, optimize stock planning, reduce overstocking risks, and improve supply chain efficiency through intelligent inventory insights and real-time analytics.  Demo: https://smart-inventory-forecasting.vercel.app/
+# Smart Inventory Forecasting
+
+<p align="center"><strong>An inventory-planning concept for estimating demand and helping teams reason about stock levels.</strong></p>
+
+## Demo
+
+The project notes list [the hosted demo](https://smart-inventory-forecasting.vercel.app/). Hosting availability can change.
+
+## Project overview
+
+This repository contains a project description and presentation images, but not the application source or build files. The diagram below is a conceptual product flow, not verified system architecture.
+
+```mermaid
+flowchart LR
+  H[Historical demand — intended input] --> F[Forecasting workflow — intended]
+  S[Stock context — intended input] --> F
+  F --> R[Demand and stock-planning insights — intended output]
+```
+
+![Inventory forecasting workflow](RAG%20FOR%20SMART%20INVENTORY%20FORECASTING.png)
+
+![Hosted interface capture](smart-inventory-forecasting.vercel.app_.png)
+
+## Reproduce locally
+
+The source code and setup steps are not present, so the project cannot be built locally from this repository. Add the implementation, sample data, evaluation notes, and reproducible installation steps. Forecasts should be treated as estimates, not guaranteed demand.
