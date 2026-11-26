@@ -24,3 +24,10 @@ flowchart LR
 ## Reproduce locally
 
 The source code and setup steps are not present, so the project cannot be built locally from this repository. Add the implementation, sample data, evaluation notes, and reproducible installation steps. Forecasts should be treated as estimates, not guaranteed demand.
+
+## Architecture
+
+
+![Smart-Inventory-Forecasting architecture map](docs/images/smart-inventory-forecasting-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/smart-inventory-forecasting-architecture.svg)
