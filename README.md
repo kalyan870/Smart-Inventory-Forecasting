@@ -4,6 +4,12 @@
 
 <p align="center"><strong>An inventory-planning concept for estimating demand and helping teams reason about stock levels.</strong></p>
 
+## Live preview
+
+![Live screenshot of Smart Inventory Forecasting](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://smart-inventory-forecasting.vercel.app/)
+
 ## Demo
 
 The project notes list [the hosted demo](https://smart-inventory-forecasting.vercel.app/). Hosting availability can change.
