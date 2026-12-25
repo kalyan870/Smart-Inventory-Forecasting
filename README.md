@@ -1,6 +1,6 @@
 # Smart Inventory Forecasting
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FSmart-Inventory-Forecasting-181717?style=flat-square&logo=github)](https://github.com/kalyan870/Smart-Inventory-Forecasting) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/Smart-Inventory-Forecasting) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://smart-inventory-forecasting.vercel.app/)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FSmart-Inventory-Forecasting-181717?style=flat-square&logo=github)](https://github.com/kalyan870/Smart-Inventory-Forecasting) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://smart-inventory-forecasting.vercel.app/)
 
 <p align="center"><strong>An inventory-planning concept for estimating demand and helping teams reason about stock levels.</strong></p>
 
